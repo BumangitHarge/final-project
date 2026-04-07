@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(36, 36, 36);
+    gap: 10px;
+    padding: 1px;
+}
+header h1 {
+    color: white;
+    font-size: 40px;
+}
+
+header img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: solid gold;
+}
+
+nav ul{
+    list-style-type: none;
+    background-color: rgb(49, 49, 49);
+    display: flex;
+    justify-content: center;
+    margin-top: 0px;
+    border-top: solid gold;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+    display: block;
+    font-size: 25px;
+}
+
+nav a:hover {
+    background-color: rgb(66, 66, 66);
+}
+
+.active {
+    background-color: rgb(66, 66, 66);
+}
+
+main .container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    max-width: 1000px;
+    margin: auto;
+    gap: 10px;
+}
+
+main .container img {
+    height: 100px;
+    width: 100px;
+    border-radius: 5px;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+main .container img:hover {
+    transform: scale(1.05);
+}
+
+main .container .items p{
+    margin-top: 2px;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    width: 100%;
+    background-color: rgb(36, 36, 36);
+    color: white;
+}
